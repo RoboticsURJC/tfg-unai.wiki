@@ -20,7 +20,7 @@ Una vez concretada la idea podemos comenzar con la investigación de los campos 
  - Una aproximación de [navegación global basada en trayectorias por las tangentes de los objetos](https://journals.sagepub.com/doi/epdf/10.5772/56613).
  - Ciertas correciones sobre el algoritmo de VFF para navegación local, añadiendo [ventanas de seguridad](https://gsyc.urjc.es/jmvega/research/pubs/2008-finalProject-guideRobot.pdf) para evitar mínimos locales y poder pasar por huecos estrechos.
  - [Controladores de redes neuronales para navegación local](https://reader.elsevier.com/reader/sd/pii/S1877050915037801?token=D124B2B21993B25ADAE5D0FFDCCC559AC6A70B27139A15F1D405A7CC4630207EA17AE16BDF476A7811DB8DBC53D50BE5&originRegion=eu-west-1&originCreation=20221017205027) en espacios dinámicos urbanos (en exteriores).
- - [No se suelen usar RFID para localización]() por su alta incertidumbre.
+ - [No se suelen usar RFID para localización](https://d1wqtxts1xzle7.cloudfront.net/71282624/08573764-with-cover-page-v2.pdf?Expires=1665945969&Signature=WnG~RhVafZZNwTVCq2AJ0txBo3-8FwnrTjcYmmKKLqWX~8tCSHAxWeXT1Q995J2SXabPJsuw7tZFnBxi3754W8aai05oeyAh-qca-3sEBS3maHkAsrcVaerjoInUbx9SIjWsMjf-RY2~2ATWFK-jMCWpviQA31399KGs5LqEpibZAqNVUo9rqfNfr8xsJiuXfJ31bXYcrVrk4iJWfjqNbIv7yvtrvANT6GI2Xw3-x4Uir5R78ka010Iu1C0iyrsANKUgqfyTyCsyNoMqjLlPkVx708kWOpXZCO6yCjQxqdzWfiYOT18XATOQZa4V42HvKHNDZhodPtv35DxikvHZhw__&Key-Pair-Id=APKAJLOHF5GGSLRBV4ZA) por su alta incertidumbre.
  - [Localización de Markov](https://www.jair.org/index.php/jair/article/view/10246/24395) con y sin asumir la suposición de Markov.
  - [Localización con el método EKF (Extended Kalman Filter) vs DR (Dead Reckoning o Navegación por estima)](https://koreascience.kr/article/JAKO201225067512393.pdf)
 
