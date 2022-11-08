@@ -29,3 +29,10 @@ También he aprendido los [distintos comportamientos que puede llegar a tener el
 
 En este proceso también se me planteó la idea de mejorar el PiBot, tal vez con un mejor control de la dirección de las ruedas y algunas otras mejoras, algo así como un PiBot2.0, para lo que también he dedicado un tiempo investigando, dando con vídeos interesantes de los que aprendí mucho, como por ejemplo:
  - [Enteder la dirección de un coche y la direccion asistida](https://www.youtube.com/watch?v=tRp3qw_T9RE)
+
+Pude recrear un modelo 3D de la dirección de un coche que puede sernos útil para nuestro prototipo, y aunque en este modelo el mecanismo está simplificado para que las ruedas giren el mismo ángulo, no debería dar problemas a la hora de que alguna rueda derrape un poco teniendo en cuenta que nuestro prototipo será de pequeño tamaño:
+
+![Vista superior del modelo 3D del mecanismo simplificado de dirección de ruedas](https://github.com/RoboticsURJC/tfg-unai/blob/main/doc/top_view_wheel_dir_mechanism.png)
+![Vista inferior del modelo 3D del mecanismo simplificado de dirección de ruedas](https://github.com/RoboticsURJC/tfg-unai/blob/main/doc/bottom_view_wheel_dir_mechanism.png)
+
+También pude leer el ![pre-proof del recien estrenado journal de Julio Vega sobre interacción humano-robot (HRI)](https://github.com/RoboticsURJC/tfg-unai/blob/main/lectures/human_robot_interaction/14.07.2021.Human_Robot_Interaction_Embedded_Platform.Julio_Vega.pdf), donde aprendí conceptos importantes en este ámbito como pueden ser el salience o la vida de los objetos almacenados en la memoria a corto plazo para poder priorizar y olvidar objetivos, la escena general creada por el robot en base a la visión desde distintos ángulos, o incluso sobre comparaciones entre los distintos tipos de cámaras para poder elegir mejor entre ellas.
