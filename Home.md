@@ -5,7 +5,7 @@ Iremos dividiendo esta sección en distintas páginas dependiendo del tema que s
 
 # [Planteamiento de ideas](https://github.com/RoboticsURJC/tfg-unai/wiki/Planteamiento-de-ideas)
 
-En esta parte se plantearán las ideas para llegar a una conclusión y teneer así mas claro la idea final del proyecto.
+Se barajan opciones e ideas para llegar a una conclusión y tener así más clara la idea final del proyecto.
 
 # [Investigación del estado del arte](https://github.com/RoboticsURJC/tfg-unai/wiki/Investigaci%C3%B3n-del-estado-del-arte)
 
