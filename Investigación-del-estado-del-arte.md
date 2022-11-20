@@ -1,5 +1,3 @@
-# Investigación del estado del arte.
-
 Una vez concretada la idea podemos comenzar con la investigación de los campos más importantes como las técnicas de localización, navegación, y ejemplos parecidos, como pueden ser los robots guías existentes en algunos museos. Podemos enumerar algunos de los conocimientos adquiridos en esta parte del proceso:
 
  - Una aproximación de [navegación global basada en trayectorias por las tangentes de los objetos](https://github.com/RoboticsURJC/tfg-unai/blob/main/lectures/state_of_art/02.05.2013.Global_Navigation_%5BTangents%5D.Alexandre_Santos_Brandao%26MarioSarcinelli-Filho%26Ricardo_Carelli.pdf).
