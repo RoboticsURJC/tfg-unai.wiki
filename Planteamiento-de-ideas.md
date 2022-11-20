@@ -1,5 +1,3 @@
-# Planteamiento de ideas.
-
 Tras un par de semanas investigando sobre proyectos existentes de temáticas parecidas, que podremos ver en la futura bibliografía de la memoria del TFG, hemos sacado en claro varias ideas que se pueden llevar a cabo, unas más originales que otras:
 
  - Realización de un robot que sigue una baliza móvil emisora de una señal de radio. Esta baliza puede ser portada por una persona, haciendo que el robot pueda ayudarle en tareas de transporte de materiales, ya bien sean maletas, la compra o ladrillos en una obra. En este proyecto serían importantes campos como la navegación global y local, el control, y el desarrollo de un diseño de sensor rotatorio de radio de 360º, pudiendo identificar desde qué dirección viene la señal.
