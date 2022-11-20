@@ -10,10 +10,15 @@ Una vez concretada la idea podemos comenzar con la investigación de los campos 
 Investigando sobre robots de bajo coste, como el [PiBot](https://github.com/RoboticsURJC/tfg-unai/blob/main/lectures/PiBot/06.11.2019.PiBot_Vision.Julio_Vega%26Jose_Maria_Canas.pdf), he aprendido que la Pi Camera es buena opción como sensor dedicado a visión artificial, debido a que con un tamaño de imagen menor, se puede llegar a un mayor ratio de fps y por tanto permitir más computo sin ralentizar el comportamiento del robot. Además he aprendido sobre la existencia y funcionamiento de los filtros Laplacianos para detección de bordes además de otras técnicas de visión artificial.
 También he aprendido los [distintos comportamientos que puede llegar a tener el PiBot y su alta utilidad tanto en la enseñanza como para servir de prototipo](https://github.com/RoboticsURJC/tfg-unai/blob/main/lectures/PiBot/12.12.2018.PiBot_Tool_For_STEM_Education.Julio_Vega%26Jose_Maria_Canas.pdf), ya que exiten herramientas que facilitan su programación y su uso, así como varias maneras de comunicarse con la Raspberry en cuestión.
 
-En este proceso también se me planteó la idea de mejorar el PiBot, tal vez con un mejor control de la dirección de las ruedas y algunas otras mejoras, algo así como un PiBot2.0, para lo que también he dedicado un tiempo investigando, dando con vídeos interesantes de los que aprendí mucho, como por ejemplo:
- - [Enteder la dirección de un coche y la direccion asistida](https://www.youtube.com/watch?v=tRp3qw_T9RE)
+En este proceso también se me planteó la idea de mejorar el PiBot, tal vez con un mejor control de la dirección de las ruedas y algunas otras mejoras como añadir un sensor de ultrasonidos (US), algo así como un PiBot2.0, para lo que también he dedicado un tiempo investigando, dando con vídeos interesantes de los que aprendí mucho, como por ejemplo el siguiente video donde se enseña el funcionamiento del mecanismo de dirección de un coche el por qué de que las ruedas deban girar un ángulo distinto:
 
-Pude recrear un modelo 3D de la dirección de un coche que puede sernos útil para nuestro prototipo, y aunque en este modelo el mecanismo está simplificado para que las ruedas giren el mismo ángulo, no debería dar problemas a la hora de que alguna rueda derrape un poco teniendo en cuenta que nuestro prototipo será de pequeño tamaño (la rueda izquierda no es visible en las imágenes para una mejor percepción del mecanismo):
+[![video](http://img.youtube.com/vi/tRp3qw_T9RE/0.jpg)](https://www.youtube.com/watch?v=tRp3qw_T9RE)
+
+Este mecanismo se muestra muy simplificado y hecho con LEGO el siguiente vídeo, en cuyo primer minuto podemos verlo un par de veces.
+
+[![video](http://img.youtube.com/vi/_7wwj9I_Qw8/0.jpg)](https://www.youtube.com/watch?v=_7wwj9I_Qw8)
+
+Habiendo aprendido esto, pude recrear un modelo 3D de la dirección de un vehículo, que puede sernos útil para el prototipo, y aunque en este modelo el mecanismo está simplificado para que las ruedas giren el mismo ángulo, así como en el video de LEGO, no debería dar problemas teniendo en cuenta el tamaño de nuestro prototipo (la rueda izquierda no se muestra en las imágenes para una mejor percepción del mecanismo):
 
 ![Vista superior del modelo 3D del mecanismo simplificado de dirección de ruedas](https://github.com/RoboticsURJC/tfg-unai/blob/main/doc/top_view_wheel_dir_mechanism.png)
 ![Vista inferior del modelo 3D del mecanismo simplificado de dirección de ruedas](https://github.com/RoboticsURJC/tfg-unai/blob/main/doc/bottom_view_wheel_dir_mechanism.png)
