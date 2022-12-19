@@ -11,6 +11,6 @@ Se barajan opciones e ideas para llegar a una conclusión y tener así más clar
 
 Se investigará sobre temas relacionados con la idea principal para una mayor percepción del entorno del robot y de su funcionamiento, así como para aprender conceptos, mecanismos y algoritmos que podrán sernos muy útiles más adelante.
 
-# [Tests técnicos](https://github.com/RoboticsURJC/tfg-unai/wiki/Tests)
+# [Tests técnicos](https://github.com/RoboticsURJC/tfg-unai/wiki/Tests-t%C3%A9cnicos)
 
 Se realizaran tests técnicos sobre distintos temas para comenzar poder enfocar el proyecto de una mejor manera.
