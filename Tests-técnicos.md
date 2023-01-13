@@ -17,4 +17,5 @@ Tras ver que con los pines de la raspberry parece no ser posible sacar resultado
 
 Personalmente creo que leer estos valores cada 0.15ms puede ser suficiente para la autolocaclización debido a que nuestro robot no se moverá muy rápidamente, por lo que su posición no cambiará lo suficientemente rápido como para deslocalizarse, pero deberemos comprobar esto más adelante ya que puede ser necesario disminuir dicho tiempo.
 
+También se deberá probar otros protocolos como pueden ser SPI o I2C para comparar sus velocidades y así usar el más rápido.
 
