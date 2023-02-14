@@ -15,6 +15,6 @@ Se investigará sobre temas relacionados con la idea principal para una mayor pe
 
 Se realizaran tests técnicos sobre distintos temas para comenzar poder enfocar el proyecto de una mejor manera.
 
-# [Simulación]()
+# [Simulación](https://github.com/RoboticsURJC/tfg-unai/wiki/Simulaci%C3%B3n)
 
 Se introducirá un modelo aproximado del robot que se va a usar para poder realizar las pruebas de software de manera más cómoda.
