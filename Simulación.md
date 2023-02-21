@@ -4,6 +4,8 @@ En este caso utilizaremos el simulador [gazebo](https://gazebosim.org/home), en 
 
 Con este procedimiento conseguimos los siguientes resultados:
 
-![pibot in gazebo img 1](https://github.com/RoboticsURJC/tfg-unai/blob/main/doc/pibot_in_gazebo.png)
+<!--![pibot in gazebo img 1](https://github.com/RoboticsURJC/tfg-unai/blob/main/doc/pibot_in_gazebo.png)-->
 
-![pibot in gazebo img 2](https://github.com/RoboticsURJC/tfg-unai/blob/main/doc/pibot_in_gazebo_2.png)
+<!--![pibot in gazebo img 2](https://github.com/RoboticsURJC/tfg-unai/blob/main/doc/pibot_in_gazebo_2.png)-->
+
+![pibot in gazebo img 3](https://github.com/RoboticsURJC/tfg-unai/blob/main/doc/pibot_in_bookstore.png)
