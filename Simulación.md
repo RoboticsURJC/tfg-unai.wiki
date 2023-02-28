@@ -9,3 +9,7 @@ Con este procedimiento conseguimos los siguientes resultados:
 Se modelaron varios [carteles de colores fluorescentes](https://github.com/RoboticsURJC/tfg-unai/tree/main/ros2_ws/src/pibot_robot/models/signs) para una mejor distinción usando métodos de visión artificial utilizando como sensor la cámara:
 
 ![fluorescent signs](https://github.com/RoboticsURJC/tfg-unai/blob/main/doc/fluorescent_signs.png)
+
+Para hacer que el mundo se parezca más al de un supermercado, redistribuiremos las estanterías y posicionaremos los carteles de la siguiente manera:
+
+![redistributed bookstore](https://github.com/RoboticsURJC/tfg-unai/blob/main/doc/redistributed_bookstore_world.png)
