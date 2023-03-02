@@ -1,5 +1,0 @@
-* [Introducción](https://github.com/RoboticsURJC/tfg-unai/wiki#introducci%C3%B3n)
-* [Planteamiento de ideas](https://github.com/RoboticsURJC/tfg-unai/wiki/Planteamiento-de-ideas)
-* [Investigación del estado del arte](https://github.com/RoboticsURJC/tfg-unai/wiki/Investigaci%C3%B3n-del-estado-del-arte)
-* [Tests técnicos](https://github.com/RoboticsURJC/tfg-unai/wiki/Tests-t%C3%A9cnicos)
-* [Simulación](https://github.com/RoboticsURJC/tfg-unai/wiki/Simulaci%C3%B3n)
