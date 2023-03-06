@@ -12,10 +12,17 @@ Con este procedimiento conseguimos los siguientes resultados:
 
 ## Reorganizacion y cambios en el mundo
 
-Para una meyor semejanza al entorno de un supermercado, se modelaron varios [carteles de colores fácilemnte distinguibles](https://github.com/RoboticsURJC/tfg-unai/tree/main/ros2_ws/src/pibot_robot/models/signs) para una mejor distinción usando métodos de visión artificial utilizando como sensor la cámara:
+Para una meyor semejanza al entorno de un supermercado, se modelaron varios [carteles de colores fácilemnte distinguibles](https://github.com/RoboticsURJC/tfg-unai/tree/main/ros2_ws/src/pibot_robot/models/signs) para una mejor distinción usando métodos de visión artificial utilizando como sensor la cámara.
 
-![fluorescent signs](https://github.com/RoboticsURJC/tfg-unai/blob/main/doc/fluorescent_signs.png)
+También podemos ver los cambios realizados para asemejarse más a la realidad:
 
-Para hacer que el mundo se parezca más al de un supermercado, redistribuiremos las estanterías y posicionaremos los carteles de la siguiente manera:
+<img src="https://github.com/RoboticsURJC/tfg-unai/blob/main/doc/fluorescent_signs.png" width="600" height="250"/>
+<img src="https://github.com/RoboticsURJC/tfg-unai/blob/main/doc/color_signs.png" width="600" height="250" />
 
-![redistributed bookstore](https://github.com/RoboticsURJC/tfg-unai/blob/main/doc/redistributed_bookstore_world.png)
+Para hacer que el mundo se parezca más al de un supermercado, redistribuiremos las estanterías y posicionaremos los carteles.
+
+También podemos observar ahora una mejoría en la iluminación, ya que ahora se pueden ver los carteles a pesar de que estos ya no emiten luz propia:
+
+<img src="https://github.com/RoboticsURJC/tfg-unai/blob/main/doc/redistributed_bookstore_world.png" width="720" height="450"/>
+<img src="https://github.com/RoboticsURJC/tfg-unai/blob/main/doc/redistributed_bookstore_world_2.png" width="480" height="450" />
+
